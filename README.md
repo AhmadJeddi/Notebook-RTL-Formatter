@@ -41,7 +41,9 @@ It preserves English text, inline code, fenced code blocks, and mathematical exp
 
 ## 🖼️ Preview
 
-The desktop interface provides a straightforward workflow for formatting notebooks.
+Notebook RTL Formatter features a simple desktop GUI for formatting Jupyter Notebooks with proper RTL text direction and alignment.
+
+<p align="center">  <img src="assets/notebook-rtl-formatter-gui.png" alt="Notebook RTL Formatter - Windows desktop application" width="750"> </p>
 
 **How to use it:**
 
@@ -137,7 +139,10 @@ The `--restore` option retrieves the original Markdown source from cell metadata
 ## 📁 Project Structure
 
 ```text
-Notebook_RTL_Formatter/
+Notebook-RTL-Formatter/
+│
+├── assets/
+│   └── notebook-rtl-formatter-gui.png
 │
 ├── notebook_rtl_formatter.py
 ├── run_windows.bat
@@ -160,9 +165,7 @@ python -m unittest -v
 
 ## 📄 License
 
-This project is distributed under the **MIT License**.
-
-See the [LICENSE.txt](LICENSE.txt) file for details.
+This project is distributed under the **[MIT License](LICENSE.txt)**.
 
 ## 🤖 Credits & Development
 
